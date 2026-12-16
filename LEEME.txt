@@ -1,0 +1,20 @@
+MiPack Styles - Fabric 1.21.4 (sin compilar ni probar todavia)
+
+COMPILAR EN WINDOWS
+1. Instala Java (JDK) 21.
+2. Descomprime esta carpeta.
+3. Abre una terminal dentro de la carpeta y escribe:   gradlew.bat build
+   (Mac o Linux:   sh gradlew build)
+   La primera vez descarga Minecraft y tarda varios minutos.
+4. El mod queda en build/libs/mipack-styles-1.0.0.jar (no el que dice "sources").
+
+INSTALAR
+1. Instala Fabric Loader para 1.21.4 (fabricmc.net).
+2. Pon en la carpeta "mods": tu jar y Fabric API para 1.21.4.
+
+USAR
+Dentro de un mundo presiona K. Elige categoria, elige estilo y pulsa Aplicar.
+El pack se crea en resourcepacks/MiPack y se activa solo.
+
+SI FALLA
+Copia el error completo y mandalo en el chat.
